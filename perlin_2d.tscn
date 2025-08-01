@@ -1,0 +1,16 @@
+[gd_scene load_steps=2 format=3 uid="uid://cxikp06ybt7e6"]
+
+[ext_resource type="Script" uid="uid://c5kihf2uv8mdk" path="res://noise.gd" id="1_64pe1"]
+
+[node name="Perlin2D" type="Node2D"]
+script = ExtResource("1_64pe1")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+stretch_mode = 5
